@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/abdulmueez/animated-github-header/main/assets/header-dark.svg" alt="Header Image" width="100%">
+  <img src="bd647483-dd69-44ac-ac41-b1ec7a89e531.png
+" alt="Header Image" width="100%">
 </p>
 
 <p align="center">
