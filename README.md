@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="bd647483-dd69-44ac-ac41-b1ec7a89e531.png
-" alt="Header Image" width="100%">
+  <img src="https://github.com/moazbengamal29/moazbengamal29/blob/main/bd647483-dd69-44ac-ac41-b1ec7a89e531.png?raw=true" alt="Header Image" width="100%">
 </p>
 
 <p align="center">
